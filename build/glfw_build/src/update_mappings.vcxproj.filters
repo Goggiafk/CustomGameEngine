@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\goggi\Desktop\Learning\CustomGameEngine\build\CMakeFiles\81b06a39c46e96882ad58b7a522995f9\update_mappings.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\goggi\Desktop\Learning\CustomGameEngine\thirdparty\glfw-3.4\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\goggi\Desktop\Learning\CustomGameEngine\thirdparty\glfw-3.4\src\mappings.h.in">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="C:\Users\goggi\Desktop\Learning\CustomGameEngine\thirdparty\glfw-3.4\CMake\GenerateMappings.cmake" />
+    <None Include="C:\Users\goggi\Desktop\Learning\CustomGameEngine\build\glfw_build\src\CMakeFiles\update_mappings" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{D8B43661-6B7C-3FEE-9D0F-F44E8A64EB12}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{1ECB3D51-A9CF-3E11-A4C4-49D5D3690D94}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
